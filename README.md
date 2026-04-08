@@ -1,0 +1,1 @@
+# scalar-open-ev-hackathon
